@@ -1,0 +1,21 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "india-city-tales",
+  "version": "1.0.0",
+  "description": "A Hindi-first workflow for researching Indian cities and producing original, map-led YouTube Shorts with scripts, visual prompts, narration, editing plans, and publishing metadata.",
+  "author": { "name": "India City Tales" },
+  "keywords": ["India", "cities", "geography", "history", "Hindi", "YouTube Shorts", "animated maps", "storytelling"],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "India City Tales",
+        "shortDescription": "Hindi city-story Shorts creator",
+        "longDescription": "Research Indian cities and turn verified geography, history, culture, infrastructure, and local stories into original Hindi YouTube Shorts. Includes hooks, concise scripts, animated-map scene plans, visual-generation prompts, narration direction, editing checklists, fact-checking, and publishing metadata.",
+        "developerName": "India City Tales",
+        "category": "Education & Research",
+        "capabilities": [],
+        "defaultPrompt": "भारत के किसी शहर पर 60 सेकंड की रोचक YouTube Short तैयार करो।"
+      }
+    }
+  }
+}
